@@ -1,0 +1,59 @@
+CORD-19 RESEARCH DATASET ANALYSIS REPORT
+==================================================
+Generated on: 2025-11-10 22:16:13
+
+EXECUTIVE SUMMARY
+------------------------------
+Total Publications: 10
+Unique Journals: 10
+Publication Years: 2020 - 2021
+
+PUBLICATIONS BY YEAR
+------------------------------
+  2020: 6 papers
+  2021: 4 papers
+
+TOP 10 JOURNALS
+------------------------------
+  Journal of Medical Research: 1 papers
+  Vaccine Journal: 1 papers
+  Nature Genetics: 1 papers
+  Public Health Reviews: 1 papers
+  Clinical Medicine: 1 papers
+  Epidemiology Today: 1 papers
+  Medical Protocols: 1 papers
+  Economic Analysis: 1 papers
+  Education Research: 1 papers
+  Healthcare Management: 1 papers
+
+DATA QUALITY SUMMARY
+------------------------------
+  title: 100.0% complete (0 missing)
+  abstract: 100.0% complete (0 missing)
+  journal: 100.0% complete (0 missing)
+  publish_time: 100.0% complete (0 missing)
+
+SAMPLE DATA (First 5 rows)
+------------------------------
+  Title: COVID-19 Transmission Dynamics
+  Journal: Journal of Medical Research
+  Year: 2020
+
+  Title: Vaccine Efficacy Study 2020
+  Journal: Vaccine Journal
+  Year: 2020
+
+  Title: SARS-CoV-2 Genome Analysis
+  Journal: Nature Genetics
+  Year: 2021
+
+  Title: Pandemic Response Strategies
+  Journal: Public Health Reviews
+  Year: 2020
+
+  Title: Clinical Trial Results 2021
+  Journal: Clinical Medicine
+  Year: 2021
+
+==================================================
+Report generated successfully!
